@@ -3,6 +3,14 @@
     <channel>
         <title>Fellow Time</title>
         <item>
+            <title>1.0.26</title>
+            <pubDate>Wed, 30 Dec 2026 17:48:59 +0000</pubDate>
+            <sparkle:version>1.0.26</sparkle:version>
+            <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Fellow-legal/fellow-time-updates/releases/download/v1.0.26/FellowTime-1.0.26.zip" length="63414373" type="application/octet-stream" sparkle:edSignature="E+Ad9YkmLy0lHGVQz0DoGT6YT/LG+im+2QgYltipg9fdL/cIR/VAZi70VnZGtnlam/CYoYxE7cIGp1+rsSYQAQ=="/>
+        </item>
+        <item>
             <title>1.0.25</title>
             <pubDate>Wed, 25 Nov 2026 23:54:24 +0000</pubDate>
             <sparkle:version>1.0.25</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Fellow-legal/fellow-time-updates/releases/download/v1.0.24/FellowTime-1.0.24.zip" length="59498656" type="application/octet-stream" sparkle:edSignature="IZ5Ios9f9Wy0FsM4pNPBkOAHEzJWyvM9iBImPwh4/vUjJ6JnMbcgf7WTe3/UMwDK9emif67RY1p9YIVwfmr0Cg=="/>
-        </item>
-        <item>
-            <title>1.0.23</title>
-            <pubDate>Sun, 25 Oct 2026 04:04:34 +0000</pubDate>
-            <sparkle:version>1.0.23</sparkle:version>
-            <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Fellow-legal/fellow-time-updates/releases/download/v1.0.23/FellowTime-1.0.23.zip" length="59494890" type="application/octet-stream" sparkle:edSignature="VuI1LhKvOYg9y8NTfeDEcFkQW+C8V8SLAUYhjQl6XrokbrPjAIh8qyOysoD4ywW4E2XeEnsTk/LZM3XZUQbLDg=="/>
         </item>
     </channel>
 </rss>
